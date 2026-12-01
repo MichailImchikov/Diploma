@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace курсач_2._0.FindParent
 {
-    public class Insourcing : ASourcing
+    public class Insourcing(Random? random = null) : ASourcing(random)
     {
         protected override int CountParametr(int[] Parent1, int[] Parent2)
         {

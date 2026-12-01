@@ -6,12 +6,12 @@ using System.Threading.Tasks;
 
 namespace курсач_2._0.StartPopulation
 {
-    public class RandomPopulations : IStartPopulations
+    public class RandomPopulations(Random? random = null) : IStartPopulations
     {
         public List<int[]> GetBasePopulation(int size,int countPopulation)
         {
             List<int[]> pupulation = new();
-            var rnd = new Random();
+            var rnd = random ?? Random.Shared;
             for (int i =0; i< countPopulation; i++)
             {
                 int[] newPermutation = new int[size];

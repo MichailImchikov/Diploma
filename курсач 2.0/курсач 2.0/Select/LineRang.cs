@@ -6,14 +6,14 @@ using System.Threading.Tasks;
 
 namespace курсач_2._0.Select
 {
-    public class LineRang : ISelect
+    public class LineRang(Random? random = null) : ISelect
     {
         public List<int[]> GetNewPopulation(List<int[]>Parents, List<int[]>Childs , KZN_Data data)
         {
             List<int[]> newPopulation = new List<int[]>();
             List<int[]> oldPopulation = new List<int[]>(Parents);
             List<float> probability = new();
-            Random rnd = new();
+            var rnd = random ?? Random.Shared;
             
             var uniqueChildren = Childs.Where(c => 
                 !Parents.Any(p => c.SequenceEqual(p)));
@@ -32,7 +32,8 @@ namespace курсач_2._0.Select
                 var sum = probability.Sum();
                 var randomValue = rnd.NextDouble() * sum;
                 int indexElemnet = -1;
-                while (randomValue >= 0)
+                // Защита от выхода за границу из-за погрешности float.
+                while (randomValue >= 0 && indexElemnet < probability.Count - 1)
                 {
                     indexElemnet++;
                     randomValue -= probability[indexElemnet];

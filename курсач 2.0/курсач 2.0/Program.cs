@@ -11,8 +11,10 @@ namespace курсач_2._0
     internal class Program
     {
         readonly static List<int> taskList = new() { 12, 14, 15, 16, 16, 17, 18, 20, 21,22, 24, 25, 27, 28, 30, 32, 64, 60, 70, 80 };
-        static void Main(string[] args)
+        static async Task<int> Main(string[] args)
         {
+            if (args.Length > 0) return await IslandExperiment.Command(args);
+
             foreach (var configuration in ConfigurationConfigTIPO.GetConfigurations())
             {
                 var problemSolving = new ProblemSolving(configuration);
@@ -25,7 +27,7 @@ namespace курсач_2._0
                 }
                 configuration.excelManager.WriteCell(22,1,configuration.DescriptionFile);
             }
-
+            return 0;
         }
     }
 }

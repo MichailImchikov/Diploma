@@ -46,7 +46,7 @@ namespace курсач_2._0
         //}
         public static (int[,]? F, int[,]? D) SpecialLoader(string filename, out int Size)
         {
-            string filePath = "task" + filename + ".txt"; // путь к вашему файлу
+            string filePath = Path.Combine(AppContext.BaseDirectory, "task" + filename + ".txt"); // путь к вашему файлу
 
             // Чтение всех данных из файла в виде списка чисел
             List<int> numbers = new List<int>();
@@ -104,7 +104,7 @@ namespace курсач_2._0
                 return SpecialLoader(filename, out Size);
             try
             {
-                using (StreamReader reader = new StreamReader("task" + filename + ".txt"))
+                using (StreamReader reader = new StreamReader(Path.Combine(AppContext.BaseDirectory, "task" + filename + ".txt")))
                 {
                     // Загружаем матрицу F
                     string line = reader.ReadLine();

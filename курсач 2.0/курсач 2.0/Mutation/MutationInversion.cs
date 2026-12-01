@@ -7,11 +7,11 @@ using System.Xml.Serialization;
 
 namespace курсач_2._0.Mutation
 {
-    public class MutationInversion: IMutation
+    public class MutationInversion(Random? random = null) : IMutation
     {
         public int[] Mutation(int[] child)
         {
-            Random rnd = new Random();
+            var rnd = random ?? Random.Shared;
             var mutant = new int[child.Length];
             int delay1 = rnd.Next(0, child.Length - 1);
             int delay2 = rnd.Next(delay1 + 1, child.Length);

@@ -7,11 +7,11 @@ using System.Threading.Tasks;
 
 namespace курсач_2._0.FindParent
 {
-    abstract public class ASourcing : IFindParents
+    abstract public class ASourcing(Random? random = null) : IFindParents
     {
         protected List<int[]> _population;
         private List<int> _showParentIndex_One;
-        private Random _rnd = new Random();
+        private readonly Random _rnd = random ?? Random.Shared;
 
         protected abstract int CountParametr(int[] Parent1, int[] Parent2);
         public (int[], int[]) GetParents(int Parameter, List<int[]> population )

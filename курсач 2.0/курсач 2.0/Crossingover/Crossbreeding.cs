@@ -1,6 +1,6 @@
 ﻿namespace курсач_2._0.Crossingover
 {
-    public class Crossbreeding : ICrossingover
+    public class Crossbreeding(Random? random = null) : ICrossingover
     {
         private int[] _child;
         private int[] _parent1;
@@ -8,7 +8,7 @@
         private int[] _tablePosition;
         public int[] GetChild(int[] Parent1, int[] Parent2)
         {
-            Random rnd = new Random();
+            var rnd = random ?? Random.Shared;
             _child = new int[Parent1.Length];
             _parent1 = Parent1;
             _parent2 = Parent2;

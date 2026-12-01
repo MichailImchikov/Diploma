@@ -9,6 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Content Include="bin/Debug/net8.0/task*.txt" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="'$(Configuration)' != 'Debug'" />
     <PackageReference Include="ClosedXML" Version="0.104.2" />
   </ItemGroup>
 
