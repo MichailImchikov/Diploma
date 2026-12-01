@@ -14,10 +14,17 @@ public class NationalInitialPopulations : IStartPopulations
     }
     public List<int[]> GetBasePopulation(int size, int countPopulation)
     {
+        // ratio задан в процентах (20, 40, ...) от размера популяции.
         var populations = new List<int[]>();
-        foreach (var member in  _members)
+        float totalRatio = _members.Sum(m => m.ratio);
+        for (int k = 0; k < _members.Count; k++)
         {
-            var memberPopulation = member.metod.GetBasePopulation( size, (int)(member.ratio * size));
+            var member = _members[k];
+            int count = k == _members.Count - 1
+                ? countPopulation - populations.Count // остаток, чтобы сумма была ровно countPopulation
+                : (int)Math.Round(countPopulation * member.ratio / totalRatio);
+            if (count <= 0) continue;
+            var memberPopulation = member.metod.GetBasePopulation(size, count);
             populations.AddRange(memberPopulation);
         }
         return populations;

@@ -15,20 +15,37 @@ namespace курсач_2._0
         {
             _fileName = fileName + ".xlsx";
 
-            // Путь к исходному файлу (шаблону)
-            _templatePath = @"C:\Users\Cokle\Desktop\Diploma\Сравнение.xlsx";
+            // Пути считаются относительно папки с exe, а не от чужого рабочего стола.
+            string baseDir = AppContext.BaseDirectory;
+
+            // Путь к исходному файлу (шаблону). Если его нет — создаём пустую таблицу.
+            _templatePath = Path.Combine(baseDir, "Сравнение.xlsx");
 
             // Путь к папке Results и конечному файлу
-            string resultsFolder = @"C:\Users\Cokle\Desktop\Diploma\Results";
+            string resultsFolder = Path.Combine(baseDir, "Results");
             Directory.CreateDirectory(resultsFolder); // создаём папку, если её нет
 
             _outputFilePath = Path.Combine(resultsFolder, _fileName);
 
-            // Если файла нет в папке Results — копируем из шаблона
+            // Если файла нет в папке Results — копируем из шаблона (или создаём новый)
             if (!File.Exists(_outputFilePath))
             {
-                File.Copy(_templatePath, _outputFilePath);
-                Console.WriteLine($"Файл {_fileName} создан как копия шаблона.");
+                if (File.Exists(_templatePath))
+                {
+                    File.Copy(_templatePath, _outputFilePath);
+                    Console.WriteLine($"Файл {_fileName} создан как копия шаблона.");
+                }
+                else
+                {
+                    using var workbook = new XLWorkbook();
+                    var sheet = workbook.Worksheets.Add("Лист1");
+                    sheet.Cell(1, 1).Value = "Задача";
+                    sheet.Cell(1, 4).Value = "Критерий";
+                    sheet.Cell(1, 5).Value = "Время, с";
+                    sheet.Cell(1, 6).Value = "Итераций";
+                    workbook.SaveAs(_outputFilePath);
+                    Console.WriteLine($"Шаблон не найден, создан новый файл {_outputFilePath}");
+                }
             }
             else
             {

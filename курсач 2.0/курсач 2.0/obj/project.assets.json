@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net8.0": {
       "ClosedXML/0.104.2": {
@@ -297,25 +297,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Cokle\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\Gangster777\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Cokle\\Desktop\\Diploma\\Code\\курсач 2.0\\курсач 2.0\\курсач 2.0.csproj",
+      "projectUniqueName": "C:\\Users\\Gangster777\\Desktop\\Униве\\Курсач\\курсач 2.0\\курсач 2.0\\курсач 2.0.csproj",
       "projectName": "курсач 2.0",
-      "projectPath": "C:\\Users\\Cokle\\Desktop\\Diploma\\Code\\курсач 2.0\\курсач 2.0\\курсач 2.0.csproj",
-      "packagesPath": "C:\\Users\\Cokle\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Cokle\\Desktop\\Diploma\\Code\\курсач 2.0\\курсач 2.0\\obj\\",
+      "projectPath": "C:\\Users\\Gangster777\\Desktop\\Униве\\Курсач\\курсач 2.0\\курсач 2.0\\курсач 2.0.csproj",
+      "packagesPath": "C:\\Users\\Gangster777\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Gangster777\\Desktop\\Униве\\Курсач\\курсач 2.0\\курсач 2.0\\obj\\",
       "projectStyle": "PackageReference",
-      "UsingMicrosoftNETSdk": false,
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\Cokle\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\Gangster777\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -327,6 +321,7 @@
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         }
@@ -340,10 +335,12 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net8.0": {
+        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "ClosedXML": {
@@ -367,7 +364,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

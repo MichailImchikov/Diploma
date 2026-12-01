@@ -51,3 +51,34 @@ C:\Users\Cokle\Desktop\Diploma\Code\курсач 2.0\курсач 2.0\bin\Debug\
 C:\Users\Cokle\Desktop\Diploma\Code\курсач 2.0\курсач 2.0\bin\Debug\net8.0\SixLabors.Fonts.dll
 C:\Users\Cokle\Desktop\Diploma\Code\курсач 2.0\курсач 2.0\bin\Debug\net8.0\System.IO.Packaging.dll
 C:\Users\Cokle\Desktop\Diploma\Code\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.csproj.Up2Date
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\курсач 2.0.exe
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\курсач 2.0.deps.json
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\курсач 2.0.runtimeconfig.json
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\курсач 2.0.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\курсач 2.0.pdb
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\ClosedXML.Parser.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\RBush.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.csproj.AssemblyReference.cache
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.AssemblyInfoInputs.cache
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.AssemblyInfo.cs
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.csproj.CoreCompileInputs.cache
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.sourcelink.json
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.csproj.Up2Date
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\refint\курсач 2.0.dll
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.pdb
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\курсач 2.0.genruntimeconfig.cache
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\obj\Debug\net8.0\ref\курсач 2.0.dll
+C:\Users\Gangster777\AppData\Local\Temp\claude\b639d982718ebb57\a47c46e8-89c9-41a1-b924-afc2f5bc896e\scratchpad\out\курсач 2.0.exe
+C:\Users\Gangster777\AppData\Local\Temp\claude\b639d982718ebb57\a47c46e8-89c9-41a1-b924-afc2f5bc896e\scratchpad\out\курсач 2.0.deps.json
+C:\Users\Gangster777\AppData\Local\Temp\claude\b639d982718ebb57\a47c46e8-89c9-41a1-b924-afc2f5bc896e\scratchpad\out\курсач 2.0.runtimeconfig.json
+C:\Users\Gangster777\AppData\Local\Temp\claude\b639d982718ebb57\a47c46e8-89c9-41a1-b924-afc2f5bc896e\scratchpad\out\курсач 2.0.dll
+C:\Users\Gangster777\AppData\Local\Temp\claude\b639d982718ebb57\a47c46e8-89c9-41a1-b924-afc2f5bc896e\scratchpad\out\курсач 2.0.pdb
+C:\Users\Gangster777\Desktop\Униве\Курсач\курсач 2.0\курсач 2.0\bin\Debug\net8.0\курсач 2.0.runtimeconfig.dev.json

@@ -7,6 +7,9 @@
         public List<int[]> GetBasePopulation(int size,int countPopulation)
         {
             _countNumber = size;
+            // Объект переиспользуется для задач разного размера — старые перестановки
+            // (другой длины) нельзя возвращать повторно.
+            _permutations.Clear();
             while (_permutations.Count < countPopulation)
             {
                 int[] newPermutation = new int[size];
@@ -22,7 +25,7 @@
                 }
                 _permutations.Add(newPermutation);
             }
-            return _permutations;
+            return new List<int[]>(_permutations);
         }
 
         public string GetName()
