@@ -15,7 +15,7 @@ MODES = ("ordinary", "islands")
 def run(dll, mode, task, seed):
     start = perf_counter_ns()
     proc = subprocess.run(["dotnet", str(dll), mode, task, str(seed), "--json"], cwd=dll.parent,
-                          capture_output=True, check=True, timeout=300)
+                          capture_output=True, check=True, timeout=1800)
     seconds = (perf_counter_ns() - start) / 1e9
     result = json.loads(proc.stdout)
     numbers = list(map(int, (dll.parent / f"task{task}.txt").read_text().split()))
@@ -38,12 +38,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dll", type=Path)
     parser.add_argument("output", type=Path, help="directory for runs.csv and summary.csv")
+    parser.add_argument("--tasks", nargs="+", default=TASKS + ["100", "200", "300", "400", "500"])
     args = parser.parse_args()
     dll = args.dll.resolve(strict=True)
     args.output.mkdir(parents=True, exist_ok=True)
     # Start each measured run as a new process. Warm the OS file cache for both modes.
     for mode in MODES:
-        run(dll, mode, TASKS[0], 42)
+        run(dll, mode, args.tasks[0], 42)
     with (args.output / "runs.csv").open("w", newline="", encoding="utf-8") as raw, \
          (args.output / "summary.csv").open("w", newline="", encoding="utf-8") as summary:
         runs, table = csv.writer(raw), csv.writer(summary)
@@ -51,7 +52,7 @@ def main():
                        "exchanges", "sent", "accepted", "permutation"])
         table.writerow(["task", "ordinary_seconds", "islands_seconds", "time_saved_pct",
                         "ordinary_cost", "islands_cost", "cost_improvement_pct"])
-        for task in TASKS:
+        for task in args.tasks:
             observations = {m: [] for m in MODES}
             for repeat, seed in enumerate(SEEDS):
                 for mode in (MODES if repeat % 2 == 0 else reversed(MODES)):
